@@ -4,6 +4,7 @@
 			"Ajeje Brazorf",
 			"Eihel",
 			"McDutchie",
+			"Srf123",
 			"Tacsipacsi",
 			"Vikipolimer"
 		]
@@ -247,7 +248,7 @@
 	"batch-deletion-warning": "This message will be displayed on batch deletion window.",
 	"pages-to-be-deleted": "This message will be displayed on batch deletion window.",
 	"page-not-found": "This message will be displayed on batch deletion window.",
-	"protect": "This message will be displayed on Adiutor menu.",
+	"protect": "This message will be displayed on Adiutor menu.\n\n{{Identical|Protect}}",
 	"batch-delete": "This message will be displayed on Adiutor menu.",
 	"detailed-analysis": "This message will be displayed on copyvio check window.",
 	"copyright-infringing-page": "This message will be displayed on copyvio check window.",
