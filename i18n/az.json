@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Hüseynzadə",
 			"NMW03",
 			"Nemoralis",
 			"ToprakM",
@@ -32,7 +33,7 @@
 	"welcome-date-change-message": "$1 tarixindən bu günədək $2 {{PLURAL:$2|redaktə}} ilə Vikipediyaya töhfə vermisiniz.",
 	"propose": "Təklif et",
 	"adiutor-dashboard-about-adiutor-title": "Adiutor nədir?",
-	"adiutor-dashboard-about-adiutor-description": "Adiutor Vikipediyada texniki işləri istifadəçilər üçün daha səmərəli və rahat etmək üçün hazırlanmış alətdir. OOUI əsaslı MediaWiki JS və JavaScript-dən istifadə etməklə yaradılmış Adiutor istifadəçilərə müxtəlif tapşırıqları asanlıqla yerinə yetirmək üçün nəzərdə tutulmuşdur. Alətin davamlı inkişafı və təkmilləşdirilməsi üçün müzakirə səhifəsində bütün təkliflər və xəta hesabatları nəzərdən keçirilir, müzakirə olunur. Vikipediya icmasının fəal iştirakı və dəstəyi Adiutor-un daha funksional və istifadəçi dostu alətə çevrilməsində mühüm rol oynayır.",
+	"adiutor-dashboard-about-adiutor-description": "Adiutor Vikipediyada texniki işləri istifadəçilər üçün daha səmərəli və rahat etmək üçün hazırlanmış alətdir. OOUI əsaslı MediaWiki JS və JavaScript-dən istifadə etməklə yaradılmış Adiutor istifadəçilərə müxtəlif tapşırıqları asanlıqla yerinə yetirmək üçün nəzərdə tutulmuşdur. Alətin davamlı inkişafı və təkmilləşdirilməsi üçün müzakirə səhifəsində bütün təkliflər və xəta hesabatları nəzərdən keçirilir və müzakirə olunur. Vikipediya icmasının fəal iştirakı və dəstəyi Adiutor-un daha funksional və istifadəçi dostu alətə çevrilməsində mühüm rol oynayır.",
 	"adiutor-dashboard-main-page": "Ana səhifə",
 	"my-talk-page": "Müzakirə səhifəm",
 	"update": "Yenilə",
@@ -44,8 +45,8 @@
 	"suggest-edit": "Redaktə təklif et",
 	"unpin-from-works": "İşlərdən çıxar",
 	"pin-to-works": "İşlərə əlavə et",
-	"clear": "Təmizlə'",
-	"edit": "Dəyiş",
+	"clear": "Təmizlə",
+	"edit": "Redaktə et",
 	"works": "İşlər",
 	"my-works": "İşlərim",
 	"passive": "Aktiv deyil",
