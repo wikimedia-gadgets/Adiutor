@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Borhan",
+			"MdMarufHossen71",
 			"Nahian",
 			"Vikipolimer",
 			"Yahya",
@@ -20,7 +21,7 @@
 	"back": "পেছনে",
 	"about": "সম্পর্কিত",
 	"adiutor-contributor-dashboard": "সাহায্যকারী - অবদানকারী ড্যাশবোর্ড",
-	"confirm-action": "অ্যাকশন নিশ্চিত করুন",
+	"confirm-action": "পদক্ষেপ নিশ্চিত করুন",
 	"speedy-deletion-policy": "দ্রুত অপসারণ নীতি",
 	"delete": "অপসারণ",
 	"other-options": "অন্যান্য বিকল্প",
@@ -352,6 +353,7 @@
 	"cmr-header-description": "এই ক্ষেত্রটি ব্যবহার করে প্রস্তুত প্রতিক্রিয়াগুলির মধ্যে একটি নির্বাচন করে আপনি আপনার পরামর্শগ্রহীতাকে দ্রুত উত্তর দিতে পারেন যিনি আপনাকে একটি প্রশ্ন জিজ্ঞাসা করেছেন ।",
 	"cmr-choose-answer": "প্রতিক্রিয়া বাছাই করুন",
 	"cmr-response": "সাড়া দিন",
+	"cmr-canned-response": "পূর্বনির্ধারিত প্রতিক্রিয়া",
 	"related-page-required": "অনুগ্রহ করে সংশ্লিষ্ট পাতা প্রবেশ করান।",
 	"warning-required": "এগিয়ে যেতে দয়া করে একটি সতর্কতা নির্বাচন করুন।",
 	"additional-rationale": "অতিরিক্ত কারণ",
